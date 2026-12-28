@@ -2,6 +2,9 @@
 
 # 📡 Radar Sistemleri El Kitabı (`radar-sistemleri-el-kitabi`)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Field: Aerospace & Defense](https://img.shields.io/badge/Field-Aerospace%20%26%20Defense-blue.svg)]()
 [![Language: Turkish](https://img.shields.io/badge/Language-Turkish-red.svg)]()
